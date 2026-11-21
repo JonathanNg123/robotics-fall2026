@@ -1,0 +1,6 @@
+{
+  "case": "clear",
+  "phase": "CONFIRM",
+  "message": "I understood that you want the {target} cup. Please say Confirm if this is correct.",
+  "rationale": "During the Clear Request trial, the robot entered the CONFIRM state after taking in my request for the blue cup. Its original feedback was \"I understood blue. Say confirm or correct the cup\". Although this message told me what color the robot was going to get, it did not explain that the robot would wait for my permission before moving. I redesigned the feedback to repeat the full request and explain the available choices."
+}
