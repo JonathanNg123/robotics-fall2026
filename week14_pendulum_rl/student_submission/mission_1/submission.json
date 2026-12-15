@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "mission": "mission_1",
+  "timestamp": "2026-12-15T00:34:23",
+  "student": {
+    "name": "",
+    "student_id": "",
+    "section": ""
+  },
+  "algorithm": "Q-learning",
+  "observations": [
+    "cart_position",
+    "cart_velocity",
+    "pole_angle",
+    "pole_angular_velocity"
+  ],
+  "actions": [
+    -10.0,
+    0.0,
+    10.0
+  ],
+  "reward_function": "1 x alive each step + 1 x pole angle + 1 x pole angle + -8 x fell",
+  "settings": {
+    "episodes": 120,
+    "max_steps": 300,
+    "learning_rate": 0.2,
+    "gamma": 0.99,
+    "epsilon": 0.8,
+    "epsilon_min": 0.05,
+    "seed": 7,
+    "q_bins_per_feature": 8,
+    "pole_length": 0.5,
+    "ethical_exploration": false,
+    "animal_position": 0.0,
+    "animal_radius": 0.18
+  },
+  "metrics": {
+    "steps": 220,
+    "mean_abs_cart_fraction": 0.1239
+  },
+  "explanations": {
+    "reward": "I chose this reward function because it rewards the agent for staying alive and keeping the pole upright. It also penalizes it for leaning too far or falling. ",
+    "observation": "I chose cart position, cart velocity, pole angle, and pole angular velocity because they allow the agent to understand where the cart is, how fast it is moving, which direction the pole is leaning, and how fast the pole is rotating. This information helps the agent decide which action to take to maintain balance.",
+    "action": "I chose -10, 0, and +10 because they allow the agent to push the cart left, apply no force, or push the cart right. ",
+    "policy_map": "The preferred push map shows which force the agent prefers based on the pole's angle and angular velocity. The state value map shows higher predicted rewards near zero angular velocity showing that the agebt might have learned to value stable states."
+  },
+  "activity_gifs": []
+}
